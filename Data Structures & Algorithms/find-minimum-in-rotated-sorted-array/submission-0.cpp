@@ -1,0 +1,13 @@
+class Solution {
+public:
+    int findMin(vector<int> &nums) {
+        int n = nums.size();
+        // int left = 0;
+        // int right = n-1;
+        int ans = nums[0];
+        for(int i =0; i<n; i++){
+            ans = min(ans,nums[i]);
+        }
+        return ans;
+    }
+};
